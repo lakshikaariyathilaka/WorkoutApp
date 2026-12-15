@@ -1,4 +1,4 @@
-# Workout App (Group 7)
+# Workout App
 
 A mobile app for logging workouts: create a workout, add movements (type, weight, sets, reps), and edit them later.
 
