@@ -1,0 +1,23 @@
+model Movement {
+  // Primary key
+  id Int @id @default(autoincrement())
+
+  // Movement information
+  weight Float
+  sets   Int
+  reps   Int
+
+  // Display order (0 = highest)
+  displayOrder Int
+
+  // Relation
+  type      MovementType @relation(fields: [typeName], references: [name])
+  typeName  String
+  Workout   Workout?     @relation(fields: [workoutId], references: [id])
+  workoutId Int?
+}
+
+model MovementType {
+  name     String     @unique
+  Movement Movement[]
+}

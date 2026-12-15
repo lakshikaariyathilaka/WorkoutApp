@@ -1,0 +1,22 @@
+{
+  "compilerOptions": {
+    "target": "ES6",
+    "esModuleInterop": true,
+    "strict": true,
+    "module": "commonjs",
+    "noEmit": true,
+
+    "forceConsistentCasingInFileNames": true,
+    "skipLibCheck": true,
+    "noUncheckedIndexedAccess": true,
+    "noImplicitAny": true,
+
+    "paths": {
+      "@/*": ["./src/*"]
+    },
+
+    "customConditions": ["development"]
+  },
+  "include": ["src/**/*.ts"],
+  "exclude": ["node_modules", "dist", "docs"]
+}
